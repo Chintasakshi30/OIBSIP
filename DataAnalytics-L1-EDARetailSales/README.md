@@ -66,10 +66,12 @@ Used as supplementary product-level data for:
 
 ## Project Files
 - `retail_sales_eda.ipynb` – Main analysis notebook.
-- `retail_sales_dataset.csv` – Primary retail sales dataset.
-- `Online Retail.xlsx` – Supplementary product-level dataset.
-- `cleaned_online_retail_data.csv` – Cleaned supplementary dataset.
+- `retail_sales_dataset.csv` – Primary retail dataset.
 - `top_10_best_selling_products.csv` – Top 10 product results.
+
+## Supplementary Dataset
+The Online Retail dataset was used for product-level analysis.
+The cleaned dataset was generated during the analysis and is not included in this repository due to its large file size.
 
 ## Conclusion
 This project demonstrates how exploratory data analysis can help identify retail sales patterns, understand customer behaviour and support data-driven business decisions.
